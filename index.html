@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP 2 - API</title>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Enzo Cornejo TP 2</h1>
+        <h2>Buscador de Personajes - Rick and Morty</h2>
+    </header>
+    <main>
+        <section class="controls">
+            <form id="filter-form" class="filters">
+                <h3>Filtros</h3>
+                <input type="text" id="filter-name" placeholder="Nombre (ej. Rick)">
+                <input type="text" id="filter-status" placeholder="Estado (alive, dead, unknown)">
+                <input type="text" id="filter-species" placeholder="Especie (ej. Human)">
+                <input type="text" id="filter-type" placeholder="Tipo">
+                <input type="text" id="filter-gender" placeholder="Género (female, male, genderless, unknown)">
+                <div class="all-characters">
+                    <button type="button" id="btn-get-all">Obtener Todos los Personajes</button>
+                    <button type="submit" id="btn-filter">Búsqueda avanzada</button>
+                </div>
+            </form>
+        </section>
+
+        <div id="error-message" class="error hidden"></div>
+
+        <section id="results" class="results-grid">
+            <!-- Contenido dinámico -->
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
